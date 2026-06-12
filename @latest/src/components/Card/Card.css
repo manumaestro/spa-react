@@ -1,0 +1,36 @@
+.custom-card {
+  background: var(--code-bg);
+  border: 2px solid var(--border);
+  border-radius: 18px;
+  padding: 28px 24px;
+  text-align: left;
+  position: relative;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow);
+}
+
+.custom-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  background: #fff;
+}
+
+.custom-card h3 {
+  color: var(--text-h);
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.card-badge {
+  position: absolute;
+  top: -12px;
+  right: 16px;
+  font-size: 12px;
+  background: var(--accent);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(255, 117, 151, 0.2);
+}

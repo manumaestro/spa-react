@@ -1,0 +1,62 @@
+:root {
+  --bg: #fff5f7;
+  --text: #6b4f5b;
+  --text-h: #4a283d;
+  --border: #fcd1da;
+  --code-bg: #fffbfb;
+  --accent: #ff7597;
+  --accent-bg: #ffe3e9;
+  --accent-border: #ffb3c6;
+  --shadow: rgba(255, 117, 151, 0.15) 0 8px 24px;
+  --sans: 'Fredoka', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: 'Fredoka', system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 18px/150% var(--sans);
+  letter-spacing: 0.3px;
+  color: var(--text);
+  background: var(--bg);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  background: #ffffff;
+  border-inline: 1px solid var(--border);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  box-shadow: 0 0 50px rgba(255, 182, 193, 0.2);
+}
+
+h1, h2, h3 {
+  font-family: var(--heading);
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 42px;
+  margin: 24px 0;
+}
+
+input, textarea {
+  border-radius: 12px !important;
+  border: 2px solid var(--border) !important;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--accent) !important;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 117, 151, 0.3);
+}

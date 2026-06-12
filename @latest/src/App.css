@@ -1,0 +1,47 @@
+.counter {
+  font-size: 16px;
+  padding: 12px 24px;
+  border-radius: 20px;
+  color: #ffffff !important;
+  background: var(--accent) !important;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(255, 117, 151, 0.3);
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: inline-block;
+}
+
+.counter:hover {
+  transform: scale(1.05) translateY(-2px);
+  background: #ff5c83 !important;
+  box-shadow: 0 6px 16px rgba(255, 117, 151, 0.4);
+}
+
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  padding: 40px 24px;
+}
+
+.ticks {
+  width: 60px;
+  height: 6px;
+  background: var(--accent-bg);
+  border-radius: 3px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.ticks::before, .ticks::after {
+  content: '✨';
+  position: absolute;
+  top: -10px;
+}
+
+.ticks::before { left: -25px; }
+.ticks::after { right: -25px; }

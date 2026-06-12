@@ -1,0 +1,42 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 40px;
+  border-bottom: 2px dashed var(--border);
+  background: #fff;
+}
+
+.nav-logo a {
+  font-weight: bold;
+  font-size: 24px;
+  color: var(--accent);
+  text-decoration: none;
+  font-family: var(--heading);
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 16px;
+  padding: 8px 16px;
+  border-radius: 15px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.nav-links a:hover {
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+.nav-links a.active {
+  background: var(--accent);
+  color: white !important;
+  font-weight: bold;
+}
