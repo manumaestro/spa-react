@@ -1,13 +1,8 @@
+import './Footer.css';
 
 function Footer() {
     return (
-        <footer
-            style={{
-                padding: '24px',
-                borderTop: '1px solid var(--border)',
-                marginTop: 'auto',
-                fontSize: '14px',
-            }}>
+        <footer className="custom-footer">
             <p>&copy; 2026 TechVanguard. Todos os direitos reservados.</p>
         </footer>
     );
